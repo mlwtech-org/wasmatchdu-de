@@ -308,20 +308,6 @@
     "isRegional": false
   },
   {
-    "id": "5tv.ar",
-    "name": "5tv",
-    "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
-    "group": "general",
-    "isRegional": false
-  },
-  {
-    "id": "5tv.ar",
-    "name": "5tv",
-    "url": "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8",
-    "group": "general",
-    "isRegional": false
-  },
-  {
     "id": "6PR.au",
     "name": "6PR",
     "url": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8",
@@ -347,13 +333,6 @@
     "name": "6 Wise Tv",
     "url": "https://edge.enhdtv.com/8150/index.m3u8",
     "group": "family",
-    "isRegional": false
-  },
-  {
-    "id": "7Gold.it",
-    "name": "7 Gold",
-    "url": "https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8",
-    "group": "entertainment",
     "isRegional": false
   },
   {
