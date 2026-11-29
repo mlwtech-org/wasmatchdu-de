@@ -273,20 +273,6 @@
     "isRegional": false
   },
   {
-    "id": "4Kurd.fr",
-    "name": "4Kurd",
-    "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
-    "group": "music",
-    "isRegional": false
-  },
-  {
-    "id": "4Music.fr",
-    "name": "4 Music",
-    "url": "https://musichls.persiana.live/hls/stream.m3u8",
-    "group": "music",
-    "isRegional": false
-  },
-  {
     "id": "4TVNews.in",
     "name": "4TV News",
     "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
@@ -305,6 +291,13 @@
     "name": "5AAB TV",
     "url": "http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8",
     "group": "entertainment",
+    "isRegional": false
+  },
+  {
+    "id": "5tv.ar",
+    "name": "5tv",
+    "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
+    "group": "general",
     "isRegional": false
   },
   {
@@ -333,6 +326,13 @@
     "name": "6 Wise Tv",
     "url": "https://edge.enhdtv.com/8150/index.m3u8",
     "group": "family",
+    "isRegional": false
+  },
+  {
+    "id": "7Gold.it",
+    "name": "7 Gold",
+    "url": "https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8",
+    "group": "entertainment",
     "isRegional": false
   },
   {
