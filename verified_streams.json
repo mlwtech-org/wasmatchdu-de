@@ -7,13 +7,6 @@
     "isRegional": false
   },
   {
-    "id": "1HDMusicTelevision.ru",
-    "name": "1HD Music Television",
-    "url": "http://176.118.197.101/1HD/index.m3u8",
-    "group": "music",
-    "isRegional": false
-  },
-  {
     "id": "1KZNTV.za",
     "name": "1KZN TV",
     "url": "https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8",
@@ -74,13 +67,6 @@
     "name": "2TV",
     "url": "https://lnk5511.bstrm.net/live/687e3ff1679c8d4d68fab6c5/hd/manifest.mpd",
     "group": "music",
-    "isRegional": false
-  },
-  {
-    "id": "2x2.ru",
-    "name": "2x2",
-    "url": "http://176.118.197.101/2x2/index.m3u8",
-    "group": "entertainment",
     "isRegional": false
   },
   {
@@ -273,6 +259,20 @@
     "isRegional": false
   },
   {
+    "id": "4Kurd.fr",
+    "name": "4Kurd",
+    "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
+    "group": "music",
+    "isRegional": false
+  },
+  {
+    "id": "4Music.fr",
+    "name": "4 Music",
+    "url": "https://musichls.persiana.live/hls/stream.m3u8",
+    "group": "music",
+    "isRegional": false
+  },
+  {
     "id": "4TVNews.in",
     "name": "4TV News",
     "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
@@ -297,6 +297,13 @@
     "id": "5tv.ar",
     "name": "5tv",
     "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
+    "group": "general",
+    "isRegional": false
+  },
+  {
+    "id": "5tv.ar",
+    "name": "5tv",
+    "url": "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8",
     "group": "general",
     "isRegional": false
   },
