@@ -7,6 +7,13 @@
     "isRegional": false
   },
   {
+    "id": "1HDMusicTelevision.ru",
+    "name": "1HD Music Television",
+    "url": "https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8",
+    "group": "music",
+    "isRegional": false
+  },
+  {
     "id": "1KZNTV.za",
     "name": "1KZN TV",
     "url": "https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8",
@@ -80,13 +87,6 @@
     "id": "2x2.ru",
     "name": "2x2",
     "url": "http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8",
-    "group": "entertainment",
-    "isRegional": false
-  },
-  {
-    "id": "2x2.ru",
-    "name": "2x2",
-    "url": "http://s7.merlive.am/2x2/index.m3u8",
     "group": "entertainment",
     "isRegional": false
   },
@@ -317,13 +317,6 @@
   {
     "id": "6TVTelugu.in",
     "name": "6 TV Telugu",
-    "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-    "group": "news",
-    "isRegional": false
-  },
-  {
-    "id": "6TVTelugu.in",
-    "name": "6 TV Telugu",
     "url": "https://yuppparoriglin.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
     "group": "news",
     "isRegional": false
@@ -347,6 +340,13 @@
     "name": "7 Info",
     "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
     "group": "news",
+    "isRegional": false
+  },
+  {
+    "id": "7SMusic.in",
+    "name": "7S Music",
+    "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
+    "group": "music",
     "isRegional": false
   }
 ]
