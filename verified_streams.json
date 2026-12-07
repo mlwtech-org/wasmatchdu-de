@@ -355,12 +355,5 @@
     "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
     "group": "music",
     "isRegional": false
-  },
-  {
-    "id": "7SMusic.in",
-    "name": "7S Music",
-    "url": "https://fta.ektv.in/live/771/master.m3u8",
-    "group": "music",
-    "isRegional": false
   }
 ]
