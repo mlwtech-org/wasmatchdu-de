@@ -79,13 +79,6 @@
   {
     "id": "2x2.ru",
     "name": "2x2",
-    "url": "http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8",
-    "group": "entertainment",
-    "isRegional": false
-  },
-  {
-    "id": "2x2.ru",
-    "name": "2x2",
     "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8",
     "group": "entertainment",
     "isRegional": false
