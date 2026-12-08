@@ -355,5 +355,40 @@
     "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
     "group": "music",
     "isRegional": false
+  },
+  {
+    "id": "7SMusic.in",
+    "name": "7S Music",
+    "url": "https://fta.ektv.in/live/771/master.m3u8",
+    "group": "music",
+    "isRegional": false
+  },
+  {
+    "id": "7SMusic.in",
+    "name": "7S Music",
+    "url": "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8",
+    "group": "music",
+    "isRegional": false
+  },
+  {
+    "id": "7TV.es",
+    "name": "7TV",
+    "url": "https://especial7tv.gestec-video.com/hls/regional.m3u8",
+    "group": "general",
+    "isRegional": false
+  },
+  {
+    "id": "7TV.es",
+    "name": "7TV",
+    "url": "https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8",
+    "group": "general",
+    "isRegional": false
+  },
+  {
+    "id": "7TV.es",
+    "name": "7TV",
+    "url": "https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8",
+    "group": "general",
+    "isRegional": false
   }
 ]
