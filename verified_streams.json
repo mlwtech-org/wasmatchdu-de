@@ -252,6 +252,13 @@
     "isRegional": false
   },
   {
+    "id": "4KidsTV.dz",
+    "name": "4Kids TV",
+    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+    "group": "kids",
+    "isRegional": false
+  },
+  {
     "id": "4Kurd.fr",
     "name": "4Kurd",
     "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
@@ -374,13 +381,6 @@
     "id": "7TV.es",
     "name": "7TV",
     "url": "https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8",
-    "group": "general",
-    "isRegional": false
-  },
-  {
-    "id": "7TV.es",
-    "name": "7TV",
-    "url": "https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8",
     "group": "general",
     "isRegional": false
   }
