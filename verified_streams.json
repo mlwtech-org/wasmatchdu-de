@@ -362,5 +362,12 @@
     "url": "https://fta.ektv.in/live/771/master.m3u8",
     "group": "music",
     "isRegional": false
+  },
+  {
+    "id": "7SMusic.in",
+    "name": "7S Music",
+    "url": "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8",
+    "group": "music",
+    "isRegional": false
   }
 ]
