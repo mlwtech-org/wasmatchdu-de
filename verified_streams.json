@@ -56,6 +56,13 @@
     "isRegional": false
   },
   {
+    "id": "2MMENA.ma",
+    "name": "2M MENA",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
+    "group": "general",
+    "isRegional": false
+  },
+  {
     "id": "2TV.ge",
     "name": "2 TV",
     "url": "https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8",
