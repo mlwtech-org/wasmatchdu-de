@@ -261,7 +261,7 @@
   {
     "id": "4KidsTV.dz",
     "name": "4Kids TV",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
     "group": "kids",
     "isRegional": false
   },
@@ -367,6 +367,13 @@
     "id": "7SMusic.in",
     "name": "7S Music",
     "url": "https://fta.ektv.in/live/771/master.m3u8",
+    "group": "music",
+    "isRegional": false
+  },
+  {
+    "id": "7SMusic.in",
+    "name": "7S Music",
+    "url": "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8",
     "group": "music",
     "isRegional": false
   }
