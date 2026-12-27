@@ -42,13 +42,6 @@
     "isRegional": false
   },
   {
-    "id": "2GB.au",
-    "name": "2GB",
-    "url": "https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8",
-    "group": "news",
-    "isRegional": false
-  },
-  {
     "id": "2M.ma",
     "name": "2M",
     "url": "http://185.9.2.18/chid_218/index.m3u8",
@@ -172,13 +165,6 @@
     "name": "3ABN Russia",
     "url": "https://3abn.bozztv.com/3abn2/Rus_live/smil:Rus_live.smil/playlist.m3u8",
     "group": "religious",
-    "isRegional": false
-  },
-  {
-    "id": "3AW.au",
-    "name": "3AW",
-    "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8",
-    "group": "news",
     "isRegional": false
   },
   {
@@ -315,13 +301,6 @@
     "isRegional": false
   },
   {
-    "id": "6PR.au",
-    "name": "6PR",
-    "url": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8",
-    "group": "news",
-    "isRegional": false
-  },
-  {
     "id": "6TVTelugu.in",
     "name": "6 TV Telugu",
     "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
@@ -382,6 +361,13 @@
     "name": "7S Music",
     "url": "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8",
     "group": "music",
+    "isRegional": false
+  },
+  {
+    "id": "7TV.es",
+    "name": "7TV",
+    "url": "https://especial7tv.gestec-video.com/hls/regional.m3u8",
+    "group": "general",
     "isRegional": false
   }
 ]
