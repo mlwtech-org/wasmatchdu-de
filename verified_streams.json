@@ -49,13 +49,6 @@
     "isRegional": false
   },
   {
-    "id": "2MMENA.ma",
-    "name": "2M MENA",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
-    "group": "general",
-    "isRegional": false
-  },
-  {
     "id": "2TV.ge",
     "name": "2 TV",
     "url": "https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8",
@@ -242,13 +235,6 @@
     "name": "4 Fun TV",
     "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
     "group": "music",
-    "isRegional": false
-  },
-  {
-    "id": "4KidsTV.dz",
-    "name": "4Kids TV",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
-    "group": "kids",
     "isRegional": false
   },
   {
