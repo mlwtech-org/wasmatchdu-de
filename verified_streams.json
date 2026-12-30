@@ -273,6 +273,13 @@
     "isRegional": false
   },
   {
+    "id": "5Drama.uk",
+    "name": "5Drama",
+    "url": "http://94.130.33.171:8089/33/index.m3u8",
+    "group": "series",
+    "isRegional": false
+  },
+  {
     "id": "5STAR.uk",
     "name": "5STAR",
     "url": "http://94.130.33.171:8089/31/index.m3u8",
@@ -287,17 +294,17 @@
     "isRegional": false
   },
   {
+    "id": "5tv.ar",
+    "name": "5tv",
+    "url": "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8",
+    "group": "general",
+    "isRegional": false
+  },
+  {
     "id": "5USA.uk",
     "name": "5USA",
     "url": "http://94.130.33.171:8089/32/index.m3u8",
     "group": "entertainment",
-    "isRegional": false
-  },
-  {
-    "id": "6TVTelugu.in",
-    "name": "6 TV Telugu",
-    "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-    "group": "news",
     "isRegional": false
   },
   {
@@ -346,13 +353,6 @@
     "id": "7SMusic.in",
     "name": "7S Music",
     "url": "https://fta.ektv.in/live/771/master.m3u8",
-    "group": "music",
-    "isRegional": false
-  },
-  {
-    "id": "7SMusic.in",
-    "name": "7S Music",
-    "url": "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8",
     "group": "music",
     "isRegional": false
   }
