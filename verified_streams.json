@@ -28,6 +28,13 @@
     "isRegional": false
   },
   {
+    "id": "1TV.ge",
+    "name": "1TV",
+    "url": "https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8",
+    "group": "general",
+    "isRegional": false
+  },
+  {
     "id": "1TwenteTV.nl",
     "name": "1Twente TV",
     "url": "https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8",
@@ -38,6 +45,13 @@
     "id": "2M.ma",
     "name": "2M",
     "url": "http://185.9.2.18/chid_218/index.m3u8",
+    "group": "general",
+    "isRegional": false
+  },
+  {
+    "id": "2TV.ge",
+    "name": "2 TV",
+    "url": "https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8",
     "group": "general",
     "isRegional": false
   },
@@ -240,7 +254,7 @@
   {
     "id": "4seven.uk",
     "name": "4seven",
-    "url": "http://94.130.33.171:8089/29/index.m3u8",
+    "url": "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest_sd.mpd",
     "group": "entertainment",
     "isRegional": false
   },
@@ -266,27 +280,6 @@
     "isRegional": false
   },
   {
-    "id": "5Action.uk",
-    "name": "5Action",
-    "url": "http://94.130.33.171:8089/54/index.m3u8",
-    "group": "entertainment",
-    "isRegional": false
-  },
-  {
-    "id": "5Drama.uk",
-    "name": "5Drama",
-    "url": "http://94.130.33.171:8089/33/index.m3u8",
-    "group": "series",
-    "isRegional": false
-  },
-  {
-    "id": "5STAR.uk",
-    "name": "5STAR",
-    "url": "http://94.130.33.171:8089/31/index.m3u8",
-    "group": "entertainment",
-    "isRegional": false
-  },
-  {
     "id": "5tv.ar",
     "name": "5tv",
     "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
@@ -301,10 +294,10 @@
     "isRegional": false
   },
   {
-    "id": "5USA.uk",
-    "name": "5USA",
-    "url": "http://94.130.33.171:8089/32/index.m3u8",
-    "group": "entertainment",
+    "id": "6TVTelugu.in",
+    "name": "6 TV Telugu",
+    "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
+    "group": "news",
     "isRegional": false
   },
   {
@@ -353,6 +346,13 @@
     "id": "7SMusic.in",
     "name": "7S Music",
     "url": "https://fta.ektv.in/live/771/master.m3u8",
+    "group": "music",
+    "isRegional": false
+  },
+  {
+    "id": "7SMusic.in",
+    "name": "7S Music",
+    "url": "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8",
     "group": "music",
     "isRegional": false
   }
